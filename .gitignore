@@ -1,0 +1,25 @@
+# === Entornos virtuales ===
+venv/
+.env/
+.venv/
+
+# === Configuración de PyCharm ===
+.idea/
+
+# === Archivos de Python ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# === Archivos temporales o de salida ===
+captures/
+output/
+runs/
+*.log
+
+# === Archivos del sistema ===
+.DS_Store
+Thumbs.db
+
+
